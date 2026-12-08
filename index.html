@@ -3,13 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kwame Acquah</title>
+  <meta name="description" content="Explore Kwame Acquah’s work in technology and agriculture.">
+  <meta name="theme-color" content="#11131a">
+  <title>Kwame Acquah — Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <a class="site-name" href="./">Kwame Acquah</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="https://github.com/kwameacquah">GitHub</a>
+    </nav>
+  </header>
   <main>
-    <h1>Kwame Acquah</h1>
-    <p>Welcome to my portfolio.</p>
-    <a href="https://github.com/kwameacquah">View my projects on GitHub</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Kwame<br>Acquah<span>.</span></h1>
+        <p>I build projects in technology and agriculture.</p>
+        <a class="primary-link" href="#work">Explore my work</a>
+      </div>
+      <div class="orbit">
+        <a class="orbit-link orbit-tech" href="#technology">
+          <span class="icon icon-terminal" aria-hidden="true"><span>›_</span></span>
+          <span>Technology</span>
+        </a>
+        <a class="orbit-link orbit-agriculture" href="#agriculture">
+          <span class="icon icon-seedling" aria-hidden="true"><span></span></span>
+          <span>Agriculture</span>
+        </a>
+      </div>
+      <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause animation</button>
+    </section>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Areas of work</h2>
+      <div class="work-grid">
+        <article id="technology" tabindex="-1">
+          <h3>Technology</h3>
+          <p>Web development and software projects.</p>
+          <a href="https://github.com/kwameacquah?tab=repositories">View my repositories</a>
+        </article>
+        <article id="agriculture" tabindex="-1">
+          <h3>Agriculture</h3>
+          <p>Projects and interests in agriculture.</p>
+        </article>
+      </div>
+    </section>
   </main>
 </body>
 </html>
